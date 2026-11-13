@@ -18,6 +18,9 @@ import cert17 from '../assets/cert-sctf-top-18-2026.webp'
 import cert18 from '../assets/cert-cyber-breaker-development-regional-2026.webp'
 import cert19 from '../assets/cert-zero-day-scholar-battle-2026.webp'
 import cert20 from '../assets/cert-zero-day-mini-games-2026.webp'
+import cert21 from '../assets/cert-joints-finalis-2026.webp'
+import cert22 from '../assets/cert-cybreak-juara-2-2026.webp'
+import cert23 from '../assets/cert-jcc-juara-1-2026.webp'
 import cert01Small from '../assets/certifications/cert-01-480.webp'
 import cert02Small from '../assets/certifications/cert-02-480.webp'
 import cert03Small from '../assets/certifications/cert-03-480.webp'
@@ -38,6 +41,9 @@ import cert17Small from '../assets/certifications/cert-17-480.webp'
 import cert18Small from '../assets/certifications/cert-18-480.webp'
 import cert19Small from '../assets/certifications/cert-19-480.webp'
 import cert20Small from '../assets/certifications/cert-20-480.webp'
+import cert21Small from '../assets/certifications/cert-21-480.webp'
+import cert22Small from '../assets/certifications/cert-22-480.webp'
+import cert23Small from '../assets/certifications/cert-23-480.webp'
 import cert01Medium from '../assets/certifications/cert-01-640.webp'
 import cert02Medium from '../assets/certifications/cert-02-640.webp'
 import cert03Medium from '../assets/certifications/cert-03-640.webp'
@@ -58,8 +64,59 @@ import cert17Medium from '../assets/certifications/cert-17-640.webp'
 import cert18Medium from '../assets/certifications/cert-18-640.webp'
 import cert19Medium from '../assets/certifications/cert-19-640.webp'
 import cert20Medium from '../assets/certifications/cert-20-640.webp'
+import cert21Medium from '../assets/certifications/cert-21-640.webp'
+import cert22Medium from '../assets/certifications/cert-22-640.webp'
+import cert23Medium from '../assets/certifications/cert-23-640.webp'
 
 export const certifications = [
+  {
+    id: 'cert-23',
+    image: cert23,
+    imageSmall: cert23Small,
+    imageMedium: cert23Medium,
+    imageWidth: 1600,
+    imageHeight: 1131,
+    title: 'Juara 1 - Jatim Cybersecurity Competition 2026',
+    issuer: 'Dinas Komunikasi dan Informatika Provinsi Jawa Timur',
+    issueDate: '2026',
+    year: 2026,
+    credentialId: '000.6.4.1/455.81/114.5/2026',
+    skills: ['CTF', 'Cybersecurity', 'Kompetisi Keamanan Siber'],
+    description:
+      'Sertifikat pencapaian Juara 1 pada Jatim Cybersecurity Competition 2026 yang diselenggarakan oleh Dinas Komunikasi dan Informatika Provinsi Jawa Timur.',
+  },
+  {
+    id: 'cert-22',
+    image: cert22,
+    imageSmall: cert22Small,
+    imageMedium: cert22Medium,
+    imageWidth: 1600,
+    imageHeight: 1130,
+    title: 'Juara 2 - CTF CYBREAK 2026',
+    issuer: 'Departemen Teknik Informatika ITS - CYBREAK 2026',
+    issueDate: '12 September 2026',
+    year: 2026,
+    credentialId: '-',
+    skills: ['CTF', 'Cybersecurity', 'Kompetisi Keamanan Siber'],
+    description:
+      'Sertifikat pencapaian Juara 2 dalam Capture The Flag (CTF) Cybersecurity Breakthrough (CYBREAK) yang diselenggarakan pada 12 September 2026 di Institut Teknologi Sepuluh Nopember.',
+  },
+  {
+    id: 'cert-21',
+    image: cert21,
+    imageSmall: cert21Small,
+    imageMedium: cert21Medium,
+    imageWidth: 1600,
+    imageHeight: 1131,
+    title: 'Finalis CTF JOINTS 2026 - Kategori SMA/SMK/Sederajat',
+    issuer: 'HIMAKOM dan HMEI FMIPA UGM',
+    issueDate: '1 November 2026',
+    year: 2026,
+    credentialId: '337/JOINTS/CTF/MIPAUGM/XI/2026',
+    skills: ['CTF', 'Cybersecurity', 'Kompetisi Keamanan Siber'],
+    description:
+      'Sertifikat finalis kompetisi Capture The Flag JOINTS 2026 kategori SMA/SMK/Sederajat sebagai peserta dari SMK Telkom Sidoarjo. Kompetisi diselenggarakan oleh HIMAKOM dan HMEI FMIPA UGM dalam rangka Dies Natalis ke-71 FMIPA UGM.',
+  },
   {
     id: 'cert-19',
     image: cert19,

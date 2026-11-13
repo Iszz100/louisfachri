@@ -6,7 +6,7 @@ import SectionHeading from '../components/common/SectionHeading'
 import { certifications } from '../data/certifications'
 import { sectionReveal, staggerContainer } from '../utils/motion'
 
-const highlightedIds = ['cert-19', 'cert-17', 'cert-02']
+const highlightedIds = ['cert-23', 'cert-22', 'cert-21']
 const previewCertifications = highlightedIds
   .map((id) => certifications.find((certification) => certification.id === id))
   .filter(Boolean)

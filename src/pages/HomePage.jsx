@@ -1,3 +1,8 @@
+import WorkspaceSection from '../sections/WorkspaceSection'
+import SkillsMatrix from '../sections/SkillsMatrix'
+import WazuhSection from '../sections/WazuhSection'
+import NetworkLabSection from '../sections/NetworkLabSection'
+import AchievementsSection from '../sections/AchievementsSection'
 import PageMeta from '../components/common/PageMeta'
 import { SITE_URL } from '../config/site'
 import CapabilitiesSection from '../sections/CapabilitiesSection'
@@ -9,11 +14,15 @@ import HeroSection from '../sections/HeroSection'
 import { Navigate, useLocation } from 'react-router'
 
 const homepageSections = [
-  { id: 'capabilities', content: <CapabilitiesSection />, className: 'content-auto-section min-h-[540px]' },
-  { id: 'featured-project', content: <FeaturedProjectSection />, className: 'content-auto-section min-h-[1180px]' },
-  { id: 'about', content: <ExperienceSection />, className: 'content-auto-section min-h-[850px]' },
-  { id: 'certifications', content: <CertificationsPreviewSection />, className: 'content-auto-section min-h-[590px]' },
-  { id: 'contact', content: <ClosingSection />, className: 'content-auto-section min-h-[520px]' },
+  { id: 'about', content: <WorkspaceSection /> },
+  { id: 'capabilities', content: <><CapabilitiesSection /><SkillsMatrix /></> },
+  { id: 'featured-project', content: <FeaturedProjectSection />, className: 'content-auto-section' },
+  { id: 'wazuh', content: <WazuhSection /> },
+  { id: 'network-lab', content: <NetworkLabSection /> },
+  { id: 'achievements', content: <AchievementsSection /> },
+  { id: 'experience', content: <ExperienceSection /> },
+  { id: 'certifications', content: <CertificationsPreviewSection />, className: 'content-auto-section' },
+  { id: 'contact', content: <ClosingSection />, className: 'content-auto-section' },
 ]
 
 const title = 'Louis Fachri — System Administrator & Cybersecurity Portfolio'

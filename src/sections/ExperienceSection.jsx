@@ -1,3 +1,4 @@
+import { Link } from 'react-router'
 import { motion, useReducedMotion } from 'framer-motion'
 import { FaBriefcase, FaGraduationCap, FaLocationDot } from 'react-icons/fa6'
 import SectionHeading from '../components/common/SectionHeading'
@@ -5,7 +6,7 @@ import { currentExperience, education, timeline } from '../data/experience'
 import { profile } from '../data/profile'
 import { premiumEase, sectionReveal, staggerContainer } from '../utils/motion'
 
-const compactTimeline = [timeline[0], timeline[2], timeline[3]].filter(Boolean)
+const compactTimeline = timeline
 
 const timelineLine = {
   hidden: { scaleY: 0 },
@@ -32,8 +33,8 @@ export default function ExperienceSection() {
     <section className="section-padding" aria-labelledby="experience-heading">
       <div className="container-shell">
         <SectionHeading
-          eyebrow="Tentang saya"
-          title="Saya mulai dari dasar, lalu banyak belajar sambil mencoba."
+          eyebrow="07 / Professional experience & education"
+          title="Perjalanan yang dibangun lewat praktik."
           description="Sekolah memberi saya fondasi. Proyek dan PKL membuat saya terbiasa melihat langsung apa yang terjadi saat service error, trafik bermasalah, atau konfigurasi belum tepat."
           headingId="experience-heading"
         />
@@ -60,15 +61,23 @@ export default function ExperienceSection() {
               <h3 className="mt-3 text-[clamp(1.45rem,2.8vw,2.1rem)] font-semibold leading-tight tracking-[-0.03em] text-slate-50">
                 {currentExperience.title}
               </h3>
+              <p className="mt-3 text-xs font-mono text-emerald-200">{currentExperience.organization} · {currentExperience.period}</p>
               <p className="mt-4 text-sm leading-7 text-slate-400">{currentExperience.description}</p>
               <ul className="mt-6 space-y-3 border-t border-white/[0.07] pt-5">
-                {currentExperience.focusAreas.slice(0, 3).map((area) => (
+                {currentExperience.focusAreas.map((area) => (
                   <li key={area} className="flex items-start gap-3 text-sm leading-6 text-slate-300">
                     <span className="mt-2.5 h-1 w-1 shrink-0 rounded-full bg-cyan-300" aria-hidden="true" />
                     {area}
                   </li>
                 ))}
               </ul>
+              <details className="mt-6 border-t border-white/10 pt-5">
+                <summary className="cursor-pointer text-cyan-200 text-sm">Lingkungan teknis & hasil pembelajaran</summary>
+                <p className="mt-4 text-sm leading-7 text-slate-400">Wazuh · OPNsense · Suricata · MikroTik · Linux · Docker. Praktik meliputi peninjauan event, konfigurasi firewall, analisis log, dan troubleshooting. Saya belajar menghubungkan gejala dengan konfigurasi serta memvalidasi perubahan di lab.</p>
+                <Link className="lab-link" to="/projects#project-opnsense-transparent-bridge-ids-ips">Lab PKL: OPNsense & IDS/IPS ↗</Link>
+                <Link className="lab-link" to="/projects#project-p-4">Proyek tim sekolah: dashboard IoT ↗</Link>
+                <p className="mt-3 text-xs leading-6 text-slate-400">Pengalaman PKL dan proyek tim ditampilkan terpisah. Nama perusahaan dan tanggal mulai belum dicantumkan dalam data sumber.</p>
+              </details>
             </motion.article>
 
             <motion.blockquote variants={sectionReveal} className="rounded-2xl border border-white/[0.08] bg-white/[0.02] p-6 text-base leading-7 text-slate-300">
@@ -99,7 +108,7 @@ export default function ExperienceSection() {
               {compactTimeline.map((item, index) => (
                 <motion.li key={item.year} variants={sectionReveal} className="grid grid-cols-[76px_1fr] gap-5 sm:grid-cols-[96px_1fr]">
                   <time className="font-mono text-xs font-semibold text-cyan-200">
-                    {item.year === '2026' ? 'Sekarang' : item.year}
+                    {item.year}
                   </time>
                   <div className={`relative pl-5 ${index < compactTimeline.length - 1 ? 'pb-8' : ''}`}>
                     {index < compactTimeline.length - 1 ? (
@@ -114,8 +123,7 @@ export default function ExperienceSection() {
                       className="absolute left-0 top-1.5 h-2 w-2 -translate-x-[3.5px] rounded-full border-2 border-[#0b1018] bg-cyan-300 shadow-[0_0_12px_rgba(34,211,238,0.35)]"
                       aria-hidden="true"
                     />
-                    <h4 className="text-base font-semibold text-slate-100">{item.title}</h4>
-                    <p className="mt-2 text-sm leading-6 text-slate-400">{item.description}</p>
+                    <details open={index === compactTimeline.length - 1}><summary className="cursor-pointer text-base font-semibold text-slate-100">{item.title}</summary><p className="mt-2 text-sm leading-6 text-slate-400">{item.description}</p></details>
                   </div>
                 </motion.li>
               ))}

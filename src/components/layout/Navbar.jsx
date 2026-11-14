@@ -4,12 +4,12 @@ import { Link, useLocation } from 'react-router'
 
 const primaryLinks = [
   { label: 'Beranda', to: '/#hero', homeSections: ['hero', 'capabilities'] },
-  { label: 'Proyek', to: '/projects', path: '/projects', homeSections: ['featured-project'] },
-  { label: 'Sertifikasi', to: '/sertifikasi', path: '/sertifikasi', homeSections: ['certifications'] },
-  { label: 'Tentang', to: '/#about', homeSections: ['about', 'contact'] },
+  { label: 'Proyek', to: '/projects', path: '/projects', homeSections: ['featured-project', 'wazuh', 'network-lab'] },
+  { label: 'Sertifikasi', to: '/sertifikasi', path: '/sertifikasi', homeSections: ['certifications', 'achievements'] },
+  { label: 'Tentang', to: '/#about', homeSections: ['about', 'experience', 'contact'] },
 ]
 
-const observedSections = ['hero', 'capabilities', 'featured-project', 'about', 'certifications', 'contact']
+const observedSections = ['hero', 'about', 'capabilities', 'featured-project', 'wazuh', 'network-lab', 'achievements', 'experience', 'certifications', 'contact']
 
 export default function Navbar() {
   const location = useLocation()

@@ -172,6 +172,7 @@ export default function CertificationsPage() {
                   return (
                     <motion.article
                       key={certification.id}
+                      id={certification.id}
                       variants={sectionReveal}
                       className="glass-panel polish-card group flex h-full flex-col overflow-hidden rounded-2xl"
                     >

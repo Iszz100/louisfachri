@@ -84,11 +84,11 @@ export default function HeroSection() {
         className="hero-parallax-orb pointer-events-none absolute right-[7%] top-[18%] -z-[1] hidden h-56 w-56 rounded-full md:block"
         style={parallaxEnabled ? { y: ambientY } : undefined}
       />
-      <div className="container-shell relative flex min-h-[calc(100svh-72px)] items-center py-16 sm:py-20 lg:min-h-[760px] lg:py-24">
-        <div className="grid w-full items-center gap-14 lg:grid-cols-[minmax(0,1.08fr)_minmax(360px,0.72fr)] lg:gap-20">
+      <div className="hero-shell container-shell relative flex items-center py-10 sm:py-14 lg:py-16">
+        <div className="hero-composition grid w-full items-center gap-8 lg:grid-cols-[minmax(0,1.08fr)_minmax(360px,0.72fr)] lg:gap-20">
           <motion.div
             style={parallaxEnabled ? { opacity: contentOpacity, y: contentY } : undefined}
-            className="max-w-[760px]"
+            className="hero-copy max-w-[760px]"
           >
             <motion.div
               variants={entrance}
@@ -113,7 +113,7 @@ export default function HeroSection() {
               animate="show"
               className="mt-8 font-mono text-[0.68rem] uppercase tracking-[0.22em] text-cyan-300"
             >
-              Halo, saya
+              LOUIS FACHRI / CYBERSECURITY & SYSTEM ENGINEERING
             </motion.p>
 
             <motion.h1
@@ -124,7 +124,7 @@ export default function HeroSection() {
               animate="show"
               className="mt-3 max-w-[11ch] text-[clamp(3rem,7.2vw,6.35rem)] font-semibold leading-[0.94] tracking-[-0.06em] text-slate-50"
             >
-              {profile.displayName.split(' ').map((word) => (
+              {profile.displayName.toUpperCase().split(' ').map((word) => (
                 <motion.span
                   key={word}
                   aria-hidden="true"
@@ -143,8 +143,8 @@ export default function HeroSection() {
               animate="show"
               className="mt-7 max-w-[720px] text-[clamp(1.2rem,2.2vw,1.7rem)] font-medium leading-[1.3] tracking-[-0.025em] text-slate-100"
             >
-              Junior System Administrator <span className="text-slate-400">&amp;</span>{' '}
-              <span className="text-cyan-200">Cybersecurity Enthusiast</span>
+              Cybersecurity Enthusiast <span className="text-slate-400">&amp;</span>{' '}
+              <span className="text-cyan-200">Junior System Administrator</span>
             </motion.p>
 
             <motion.p
@@ -198,6 +198,8 @@ export default function HeroSection() {
               </motion.a>
             </motion.div>
 
+            <p className="mt-6 font-mono text-xs leading-6 text-emerald-200">Blue Team / SOC / Network Security / Linux Infrastructure</p>
+
             <motion.dl
               variants={entrance}
               custom={0.61}
@@ -220,7 +222,7 @@ export default function HeroSection() {
             style={parallaxEnabled ? { y: portraitY } : undefined}
             onPointerMove={handlePortraitPointerMove}
             onPointerLeave={resetPortraitTilt}
-            className="relative mx-auto w-full max-w-[430px] lg:mx-0 lg:ml-auto"
+            className="hero-portrait relative mx-auto w-full max-w-[380px] lg:mx-0 lg:ml-auto"
           >
             <motion.div
               aria-hidden="true"
@@ -258,7 +260,7 @@ export default function HeroSection() {
               <div className="absolute -inset-5 -z-10 rounded-[2.2rem] bg-cyan-300/[0.035] blur-2xl" aria-hidden="true" />
               <div className="overflow-hidden rounded-[1.5rem] border border-white/10 bg-[#0b111a] shadow-[0_28px_80px_rgba(0,0,0,0.38)]">
                 <div className="flex items-center justify-between border-b border-white/[0.08] px-5 py-4">
-                  <span className="font-mono text-[0.65rem] uppercase tracking-[0.2em] text-slate-400">Foto / 01</span>
+                  <span className="font-mono text-[0.65rem] uppercase tracking-[0.2em] text-slate-400">SECURITY WORKSPACE / 01</span>
                   <span className="flex items-center gap-2 text-[0.65rem] font-medium text-slate-300">
                     <span className="h-1.5 w-1.5 rounded-full bg-cyan-300" aria-hidden="true" />
                     Belajar sambil praktik

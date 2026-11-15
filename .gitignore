@@ -7,8 +7,8 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
+node_modules/
+dist/
 dist-ssr
 *.local
 
@@ -30,3 +30,12 @@ dist-ssr
 .env
 .env.*
 artifacts/visual-review/
+
+# Internal review notes (public docs remain trackable)
+docs/PHASE-2-VISUAL-REVIEW.md
+docs/REDESIGN-NOTES.md
+
+# Generated testing reports
+playwright-report/
+test-results/
+coverage/

@@ -3,7 +3,9 @@ import { FaTrophy } from 'react-icons/fa6'
 import { certifications } from '../data/certifications'
 const highlights = [
   'cert-23',
+  'cert-25',
   'cert-22',
+  'cert-24',
   'cert-21',
   'cert-19',
   'cert-17',
@@ -32,14 +34,14 @@ export default function AchievementsSection() {
             <article key={cert.id} className="achievement-card">
               <div className="flex items-center justify-between">
                 <FaTrophy
-                  className={i < 2 ? 'text-amber-200' : 'text-cyan-200'}
+                  className={i < 4 ? 'text-amber-200' : 'text-cyan-200'}
                   aria-hidden="true"
                 />
                 <span className="text-xs font-mono text-slate-400">
-                  CTF / {cert.year}
+                  {cert.skills.includes('LKS') ? 'LKS' : 'CTF'} / {cert.year}
                 </span>
               </div>
-              <p className="achievement-rank">{cert.title.match(/^(Juara [12]|Finalis|Top 10 Honorable Mention|Top 18 Nasional)/)?.[0]}</p>
+              <p className="achievement-rank">{cert.title.match(/^(Juara [12]|Best Attacker|Finalis|Top 10 Honorable Mention|Top 18 Nasional)/)?.[0]}</p>
               <h3 className="mt-3 text-lg font-semibold">{cert.title}</h3>
               <p className="mt-3 text-sm text-slate-400">{cert.issuer}</p>
               <details className="mt-5">

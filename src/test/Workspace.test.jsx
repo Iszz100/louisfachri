@@ -62,9 +62,9 @@ describe('security workspace interactions', () => {
       screen.getByRole('heading', { name: 'Management Interface' }),
     ).toBeInTheDocument()
   })
-  it('links all six documented achievements to the archive', () => {
+  it('links all eight documented achievements to the archive', () => {
     mount(<AchievementsSection />)
-    expect(screen.getAllByRole('article')).toHaveLength(6)
+    expect(screen.getAllByRole('article')).toHaveLength(8)
     expect(
       screen.getAllByRole('link', { name: 'Detail pencapaian ↗' })[0],
     ).toHaveAttribute('href', '/sertifikasi#cert-23')

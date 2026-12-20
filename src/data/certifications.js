@@ -21,6 +21,8 @@ import cert20 from '../assets/cert-zero-day-mini-games-2026.webp'
 import cert21 from '../assets/cert-joints-finalis-2026.webp'
 import cert22 from '../assets/cert-cybreak-juara-2-2026.webp'
 import cert23 from '../assets/cert-jcc-juara-1-2026.webp'
+import cert24 from '../assets/cert-play-it-best-attacker-2026.webp'
+import cert25 from '../assets/cert-lks-juara-2-2026.webp'
 import cert01Small from '../assets/certifications/cert-01-480.webp'
 import cert02Small from '../assets/certifications/cert-02-480.webp'
 import cert03Small from '../assets/certifications/cert-03-480.webp'
@@ -44,6 +46,8 @@ import cert20Small from '../assets/certifications/cert-20-480.webp'
 import cert21Small from '../assets/certifications/cert-21-480.webp'
 import cert22Small from '../assets/certifications/cert-22-480.webp'
 import cert23Small from '../assets/certifications/cert-23-480.webp'
+import cert24Small from '../assets/certifications/cert-24-480.webp'
+import cert25Small from '../assets/certifications/cert-25-480.webp'
 import cert01Medium from '../assets/certifications/cert-01-640.webp'
 import cert02Medium from '../assets/certifications/cert-02-640.webp'
 import cert03Medium from '../assets/certifications/cert-03-640.webp'
@@ -67,8 +71,42 @@ import cert20Medium from '../assets/certifications/cert-20-640.webp'
 import cert21Medium from '../assets/certifications/cert-21-640.webp'
 import cert22Medium from '../assets/certifications/cert-22-640.webp'
 import cert23Medium from '../assets/certifications/cert-23-640.webp'
+import cert24Medium from '../assets/certifications/cert-24-640.webp'
+import cert25Medium from '../assets/certifications/cert-25-640.webp'
 
 export const certifications = [
+  {
+    id: 'cert-25',
+    image: cert25,
+    imageSmall: cert25Small,
+    imageMedium: cert25Medium,
+    imageWidth: 1600,
+    imageHeight: 1131,
+    title: 'Juara 2 - LKS Dikmen Cyber Security Kabupaten Sidoarjo',
+    issuer: 'Cabang Dinas Pendidikan Wilayah Sidoarjo',
+    issueDate: '14 Desember 2026',
+    year: 2026,
+    credentialId: '07/LKSDikmen.Sda/XII/2026',
+    skills: ['LKS', 'Cybersecurity', 'Kompetisi Keamanan Siber'],
+    description:
+      'Sertifikat pencapaian Juara 2 bidang Cyber Security dalam Lomba Kompetensi Siswa (LKS) Dikmen Kabupaten Sidoarjo Tahun 2027 yang dilaksanakan pada 14 - 17 Desember 2026.',
+  },
+  {
+    id: 'cert-24',
+    image: cert24,
+    imageSmall: cert24Small,
+    imageMedium: cert24Medium,
+    imageWidth: 1600,
+    imageHeight: 1131,
+    title: 'Best Attacker - Play IT! PLUS CTF 2026',
+    issuer: 'Politeknik Negeri Malang',
+    issueDate: '28 November 2026',
+    year: 2026,
+    credentialId: '39536/PL2/KM/2026',
+    skills: ['CTF', 'Cybersecurity', 'Kompetisi Keamanan Siber'],
+    description:
+      'Sertifikat penghargaan Best Attacker dalam Kompetisi Nasional Play IT! PLUS CTF yang diselenggarakan oleh Politeknik Negeri Malang pada 06 November - 28 November 2026.',
+  },
   {
     id: 'cert-23',
     image: cert23,

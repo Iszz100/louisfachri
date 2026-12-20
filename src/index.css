@@ -614,12 +614,13 @@ p {
 .management-node {margin-top:1.5rem;padding-top:1.5rem;border-top:1px dashed #67e8f9;}
 .network-inspector {padding:2rem;border-left:2px solid #6ee7b7;background:#ffffff03;min-height:270px;}
 .achievement-section {border-block:1px solid #ffffff10;background:radial-gradient(ellipse at 10% 0%,#14362b50,transparent 65%);}
-.achievement-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:3rem;}
+.achievement-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin-top:3rem;}
 .achievement-card {padding:1.7rem;border:1px solid #ffffff15;border-radius:1rem;background:#ffffff02;transition:transform .2s,border-color .2s;}
 .achievement-card:hover {transform:translateY(-3px);border-color:#6ee7b755;}
 .achievement-card:first-child {background:linear-gradient(135deg,#9b7f2120,#ffffff02);border-color:#c7b36655;}
 summary:focus-visible,.lab-link:focus-visible {outline:2px solid #67e8f9;outline-offset:5px;border-radius:3px;}
-@media(max-width:1023px){.workspace-grid{gap:2rem;grid-template-columns:1fr}.achievement-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1279px){.achievement-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1023px){.workspace-grid{gap:2rem;grid-template-columns:1fr}}
 @media(max-width:767px){.skills-grid,.network-layout,.achievement-grid{grid-template-columns:1fr}.network-board,.network-inspector{padding:1.25rem}.lab-title{font-size:2rem}.skill-row summary{font-size:.85rem}.achievement-card{padding:1.4rem}.lab-stats{gap:1.5rem}}
 @media(prefers-reduced-motion:reduce){.achievement-card:hover{transform:none}.network-node,.lab-filters button,.achievement-card{transition:none}}
 .terminal-intro { animation: terminal-type .9s steps(9,end) both; }
@@ -639,7 +640,7 @@ summary:focus-visible,.lab-link:focus-visible {outline:2px solid #67e8f9;outline
 .skill-row summary { min-height:44px; padding:.7rem 0; }
 .skill-row summary span { font-size:.65rem; }
 .achievement-rank { margin-top:1.5rem; font:500 clamp(1.25rem,2vw,1.8rem)/1.25 ui-monospace,monospace; color:#a5f3fc; letter-spacing:-.04em; }
-.achievement-card:nth-child(-n+2) .achievement-rank { color:#fde68a; }
+.achievement-card:nth-child(-n+4) .achievement-rank { color:#fde68a; }
 .achievement-card { display:flex; flex-direction:column; }
 .achievement-card .lab-link { margin-top:auto; padding-top:1.25rem; }
 .soc-status-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }

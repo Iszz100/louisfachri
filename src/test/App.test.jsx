@@ -116,11 +116,11 @@ describe('certificate discovery', () => {
       screen.getByRole('heading', { level: 2, name: 'Top 18 Nasional - Steven Capture The Flag (SCTF) 2026' }),
     ).toBeInTheDocument()
     expect(screen.getByText('DCSC/SCTF/2026/155')).toBeInTheDocument()
-    expect(screen.getByText('Menampilkan 1 dari 23 sertifikat.')).toBeInTheDocument()
+    expect(screen.getByText('Menampilkan 1 dari 25 sertifikat.')).toBeInTheDocument()
 
     await user.click(screen.getByRole('button', { name: 'Reset' }))
     expect(search).toHaveValue('')
-    expect(screen.getByText('Menampilkan 23 dari 23 sertifikat.')).toBeInTheDocument()
+    expect(screen.getByText('Menampilkan 25 dari 25 sertifikat.')).toBeInTheDocument()
   })
 
   it('filters certificates by year and supports an empty state', async () => {
@@ -128,7 +128,7 @@ describe('certificate discovery', () => {
     renderApp('/sertifikasi')
 
     await user.selectOptions(await screen.findByRole('combobox', { name: 'Tahun' }), '2026')
-    expect(screen.getByText('Menampilkan 8 dari 23 sertifikat.')).toBeInTheDocument()
+    expect(screen.getByText('Menampilkan 10 dari 25 sertifikat.')).toBeInTheDocument()
 
     await user.type(screen.getByRole('searchbox', { name: 'Cari judul, penerbit, atau kompetensi' }), 'tidak mungkin ditemukan')
     expect(screen.getByRole('heading', { level: 2, name: 'Sertifikat tidak ditemukan' })).toBeInTheDocument()

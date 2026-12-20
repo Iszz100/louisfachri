@@ -139,7 +139,7 @@ describe('project links', () => {
   it('renders the verified team repository and omits the invalid legacy URL', () => {
     render(
       <MemoryRouter>
-        <ProjectsSection />
+        <ProjectsSection showAllByDefault />
       </MemoryRouter>,
     )
 
@@ -164,11 +164,11 @@ describe('project showcase', () => {
     )
 
     expect(screen.getAllByRole('article')).toHaveLength(4)
-    expect(screen.getByText('4 dari 6 proyek ditampilkan')).toBeInTheDocument()
+    expect(screen.getByText(`4 dari ${projects.length} proyek ditampilkan`)).toBeInTheDocument()
 
     await user.click(screen.getByRole('button', { name: 'Lihat Semua Proyek' }))
-    expect(screen.getAllByRole('article')).toHaveLength(6)
-    expect(screen.getByText('6 proyek ditampilkan')).toBeInTheDocument()
+    expect(screen.getAllByRole('article')).toHaveLength(projects.length)
+    expect(screen.getByText(`${projects.length} proyek ditampilkan`)).toBeInTheDocument()
 
     await user.click(screen.getByRole('button', { name: 'Tampilkan Lebih Sedikit' }))
     expect(screen.getAllByRole('article')).toHaveLength(4)
@@ -199,8 +199,8 @@ describe('project showcase', () => {
 
     await user.click(screen.getByRole('button', { name: 'Cybersecurity' }))
 
-    expect(screen.getAllByRole('article')).toHaveLength(2)
-    expect(screen.getByText('2 proyek ditampilkan')).toBeInTheDocument()
+    expect(screen.getAllByRole('article')).toHaveLength(10)
+    expect(screen.getByText('10 proyek ditampilkan')).toBeInTheDocument()
     expect(screen.getByRole('heading', {
       name: 'OPNsense Transparent Bridge & IDS/IPS Security Lab',
     })).toBeInTheDocument()
@@ -210,7 +210,7 @@ describe('project showcase', () => {
     const user = userEvent.setup()
     render(
       <MemoryRouter>
-        <ProjectsSection />
+        <ProjectsSection showAllByDefault />
       </MemoryRouter>,
     )
 

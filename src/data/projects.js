@@ -48,6 +48,7 @@ import malwarePhishingRulesets from '../assets/projects/opnsense-security-lab/15
 import ipsAlertToDrop from '../assets/projects/opnsense-security-lab/16-ips-alert-to-drop.webp'
 import ipsRulesDrop from '../assets/projects/opnsense-security-lab/17-ips-rules-drop.webp'
 import eicarSafeTest from '../assets/projects/opnsense-security-lab/18-eicar-safe-test.webp'
+import { socProjects } from './socProjects'
 
 const opnsenseSecurityLabGallery = [
   {
@@ -259,6 +260,7 @@ export const projects = [
     images: opnsenseSecurityLabGallery.map((item) => item.src),
     gallery: opnsenseSecurityLabGallery,
   },
+  ...socProjects,
   {
     id: 'p-1',
     title: 'Website Chatbot UKS & Perpustakaan (Flask) - Deployment & Operasional Service',

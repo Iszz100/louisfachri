@@ -356,7 +356,7 @@ export const certifications = [
     issuer: 'Telkom Prima Cipta Certifia (TPCC)',
     issueDate: '22 Desember 2025',
     year: 2025,
-    credentialId: 'D2500697',
+    credentialId: 'D2500897',
     skills: ['Cybersecurity', 'Security Operations Basics', 'Digital Security'],
     description: 'Sertifikat kelulusan program pelatihan Cyber Security Officer pada DigiUp 2025.',
   },

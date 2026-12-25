@@ -23,6 +23,7 @@ import cert22 from '../assets/cert-cybreak-juara-2-2026.webp'
 import cert23 from '../assets/cert-jcc-juara-1-2026.webp'
 import cert24 from '../assets/cert-play-it-best-attacker-2026.webp'
 import cert25 from '../assets/cert-lks-juara-2-2026.webp'
+import cert26 from '../assets/cert-mikrotik-mtcna-2026.webp'
 import cert01Small from '../assets/certifications/cert-01-480.webp'
 import cert02Small from '../assets/certifications/cert-02-480.webp'
 import cert03Small from '../assets/certifications/cert-03-480.webp'
@@ -48,6 +49,7 @@ import cert22Small from '../assets/certifications/cert-22-480.webp'
 import cert23Small from '../assets/certifications/cert-23-480.webp'
 import cert24Small from '../assets/certifications/cert-24-480.webp'
 import cert25Small from '../assets/certifications/cert-25-480.webp'
+import cert26Small from '../assets/certifications/cert-26-480.webp'
 import cert01Medium from '../assets/certifications/cert-01-640.webp'
 import cert02Medium from '../assets/certifications/cert-02-640.webp'
 import cert03Medium from '../assets/certifications/cert-03-640.webp'
@@ -73,6 +75,7 @@ import cert22Medium from '../assets/certifications/cert-22-640.webp'
 import cert23Medium from '../assets/certifications/cert-23-640.webp'
 import cert24Medium from '../assets/certifications/cert-24-640.webp'
 import cert25Medium from '../assets/certifications/cert-25-640.webp'
+import cert26Medium from '../assets/certifications/cert-26-640.webp'
 
 export const certifications = [
   {
@@ -138,6 +141,23 @@ export const certifications = [
     skills: ['CTF', 'Cybersecurity', 'Kompetisi Keamanan Siber'],
     description:
       'Sertifikat pencapaian Juara 2 yang diraih sebagai anggota tim SCS dalam Capture The Flag (CTF) Cybersecurity Breakthrough (CYBREAK) yang diselenggarakan pada 12 September 2026 di Institut Teknologi Sepuluh Nopember. Sertifikat diterbitkan atas nama tim.',
+  },
+  {
+    id: 'cert-26',
+    image: cert26,
+    imageSmall: cert26Small,
+    imageMedium: cert26Medium,
+    imageWidth: 1131,
+    imageHeight: 1600,
+    title: 'MikroTik Certified Network Associate (MTCNA)',
+    issuer: 'MikroTik',
+    issueDate: '22 Oktober 2026',
+    year: 2026,
+    credentialId: '2610NA0908',
+    credentialUrl: 'https://mikrotik.com/certificates',
+    skills: ['MikroTik', 'Networking', 'Network Administration'],
+    description:
+      'Sertifikasi kompetensi jaringan MikroTik Certified Network Associate (MTCNA) yang diterbitkan oleh MikroTik dan berlaku selama tiga tahun sejak tanggal terbit.',
   },
   {
     id: 'cert-21',

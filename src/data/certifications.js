@@ -137,7 +137,7 @@ export const certifications = [
     credentialId: '-',
     skills: ['CTF', 'Cybersecurity', 'Kompetisi Keamanan Siber'],
     description:
-      'Sertifikat pencapaian Juara 2 dalam Capture The Flag (CTF) Cybersecurity Breakthrough (CYBREAK) yang diselenggarakan pada 12 September 2026 di Institut Teknologi Sepuluh Nopember.',
+      'Sertifikat pencapaian Juara 2 yang diraih sebagai anggota tim SCS dalam Capture The Flag (CTF) Cybersecurity Breakthrough (CYBREAK) yang diselenggarakan pada 12 September 2026 di Institut Teknologi Sepuluh Nopember. Sertifikat diterbitkan atas nama tim.',
   },
   {
     id: 'cert-21',
